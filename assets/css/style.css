@@ -602,14 +602,86 @@ kbd {
   flex-wrap: wrap;
 }
 
-/* Screenshots / Mockup Frame (Developer Spec View) */
-.octo-mockup-frame {
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 12px;
-  box-shadow: 0 1px 0 rgba(27, 31, 36, 0.04);
+/* Showcase Split Layout */
+.octo-showcase-split {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: center;
+  margin-top: 20px;
 }
+
+.octo-feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.octo-screen-selector-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 18px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: left;
+}
+
+.octo-screen-selector-card:hover {
+  background-color: var(--color-surface-elevated);
+  border-color: var(--color-border-hover);
+}
+
+.octo-screen-selector-card.active {
+  background-color: var(--color-surface-elevated);
+  border-color: var(--color-primary);
+  border-left: 3px solid var(--color-primary);
+}
+
+.octo-feature-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-neutral);
+  background-color: var(--color-bg);
+  padding: 3px 7px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border);
+}
+
+.octo-screen-selector-card.active .octo-feature-num {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  border-color: var(--color-primary);
+}
+
+.octo-feature-text h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 2px;
+}
+
+.octo-feature-text p {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+.octo-showcase-phone-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .octo-showcase-split {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 .octo-mockup-topbar {
   display: flex;

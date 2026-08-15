@@ -4,29 +4,44 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Screenshot Tab Switcher
-  const screenshotRows = document.querySelectorAll('.octo-screen-selector');
-  const screenshotImages = document.querySelectorAll('.octo-mockup-img');
-  const screenshotCaption = document.getElementById('screenshotCaption');
+  // 1. Interactive Screenshot & Feature Selector
+  const screenshotCards = document.querySelectorAll('.octo-screen-selector-card');
+  const showcaseImages = document.querySelectorAll('.octo-showcase-phone-wrapper .octo-mockup-img');
+  const showcaseLiveCaption = document.getElementById('showcaseLiveCaption');
+  const heroMockupImages = document.querySelectorAll('.hero-repo-banner .octo-mockup-img');
+  const heroCaption = document.getElementById('screenshotCaption');
 
-  screenshotRows.forEach(row => {
-    row.addEventListener('click', () => {
-      const targetId = row.getAttribute('data-target');
-      const caption = row.getAttribute('data-caption');
+  screenshotCards.forEach((card, index) => {
+    card.addEventListener('click', () => {
+      const caption = card.getAttribute('data-caption');
 
-      screenshotRows.forEach(r => r.classList.remove('active'));
-      row.classList.add('active');
+      // Update card active state
+      screenshotCards.forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
 
-      screenshotImages.forEach(img => {
-        if (img.id === targetId) {
+      // Update active showcase phone image
+      showcaseImages.forEach((img, i) => {
+        if (i === index) {
           img.classList.add('active');
         } else {
           img.classList.remove('active');
         }
       });
 
-      if (screenshotCaption && caption) {
-        screenshotCaption.textContent = caption;
+      // Update hero mockup image if present
+      heroMockupImages.forEach((img, i) => {
+        if (i === index) {
+          img.classList.add('active');
+        } else {
+          img.classList.remove('active');
+        }
+      });
+
+      if (showcaseLiveCaption && caption) {
+        showcaseLiveCaption.textContent = caption;
+      }
+      if (heroCaption && caption) {
+        heroCaption.textContent = caption;
       }
     });
   });
@@ -92,31 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 5. Storage Simulator
-  const simulateBtn = document.getElementById('octoSimulateBtn');
-  const storageSummary = document.getElementById('octoStorageSummary');
-  const junkRow = document.getElementById('octoJunkRow');
-
-  if (simulateBtn && storageSummary && junkRow) {
-    let isCleaned = false;
-    simulateBtn.addEventListener('click', () => {
-      if (!isCleaned) {
-        junkRow.style.display = 'none';
-        storageSummary.innerHTML = '<span style="color:var(--color-success)">✓ 48.6 GB available</span> of 128 GB (+18.4 GB recovered)';
-        simulateBtn.textContent = 'Reset Disk State';
-        simulateBtn.classList.replace('btn-octo-primary', 'btn-octo-outline');
-        isCleaned = true;
-      } else {
-        junkRow.style.display = 'flex';
-        storageSummary.innerHTML = '<span style="color:var(--color-warning)">30.2 GB available</span> of 128 GB';
-        simulateBtn.textContent = 'Run Garbage Collection / Clean';
-        simulateBtn.classList.replace('btn-octo-outline', 'btn-octo-primary');
-        isCleaned = false;
-      }
-    });
-  }
-
-  // 6. Smooth Scrolling for Table of Contents
+  // 5. Smooth Scrolling for Table of Contents
   const tocLinks = document.querySelectorAll('.octo-legal-toc a[href^="#"]');
   tocLinks.forEach(link => {
     link.addEventListener('click', (e) => {
