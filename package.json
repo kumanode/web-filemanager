@@ -1,7 +1,7 @@
 {
-  "name": "file-manager-web",
+  "name": "web-filemanager",
   "version": "1.4.0",
-  "description": "Official Web Landing Page, Terms of Use, and Privacy Policy for Fossify File Manager (Solana Seeker & Android)",
+  "description": "Official Web Landing Page, Terms of Use, and Privacy Policy for File Manager (Solana Seeker & Android)",
   "private": true,
   "scripts": {
     "dev": "npx -y serve .",
@@ -13,9 +13,8 @@
     "solana-mobile",
     "dapp",
     "privacy-first",
-    "fossify",
     "android"
   ],
-  "author": "Fossify / Community",
+  "author": "kumanode",
   "license": "GPL-3.0"
 }
