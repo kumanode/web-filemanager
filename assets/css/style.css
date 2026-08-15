@@ -602,85 +602,121 @@ kbd {
   flex-wrap: wrap;
 }
 
-/* Showcase Split Layout */
-.octo-showcase-split {
+/* Clean & Modern App Showcase Grid */
+.octo-showcase-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 28px;
-  align-items: center;
-  margin-top: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 24px;
 }
 
-.octo-feature-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.octo-screen-selector-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  padding: 14px 18px;
+.octo-showcase-card {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.octo-showcase-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.octo-showcase-img-wrap {
+  background-color: #080B0F;
+  border-bottom: 1px solid var(--color-border);
+  height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
   cursor: pointer;
-  transition: var(--transition);
-  text-align: left;
+  overflow: hidden;
+  padding: 12px;
 }
 
-.octo-screen-selector-card:hover {
-  background-color: var(--color-surface-elevated);
-  border-color: var(--color-border-hover);
+.octo-showcase-img-wrap img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease;
 }
 
-.octo-screen-selector-card.active {
-  background-color: var(--color-surface-elevated);
-  border-color: var(--color-primary);
-  border-left: 3px solid var(--color-primary);
+.octo-showcase-card:hover .octo-showcase-img-wrap img {
+  transform: scale(1.02);
 }
 
-.octo-feature-num {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--color-neutral);
-  background-color: var(--color-bg);
-  padding: 3px 7px;
-  border-radius: var(--radius-xs);
+.octo-showcase-zoom-hint {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: rgba(22, 27, 34, 0.85);
   border: 1px solid var(--color-border);
+  backdrop-filter: blur(4px);
+  color: var(--color-text-primary);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity var(--transition);
+  pointer-events: none;
 }
 
-.octo-screen-selector-card.active .octo-feature-num {
-  background-color: var(--color-primary);
-  color: #FFFFFF;
-  border-color: var(--color-primary);
+.octo-showcase-img-wrap:hover .octo-showcase-zoom-hint {
+  opacity: 1;
 }
 
-.octo-feature-text h4 {
-  font-size: 14px;
+.octo-showcase-body {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.octo-showcase-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.octo-showcase-body h3 {
+  font-size: 16px;
   font-weight: 600;
   color: var(--color-text-primary);
-  margin-bottom: 2px;
+  margin-bottom: 6px;
 }
 
-.octo-feature-text p {
-  font-size: 12px;
+.octo-showcase-body p {
+  font-size: 13px;
   color: var(--color-text-secondary);
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
-.octo-showcase-phone-wrapper {
-  display: flex;
-  justify-content: center;
-}
-
-@media (max-width: 900px) {
-  .octo-showcase-split {
-    grid-template-columns: 1fr;
+@media (max-width: 1024px) {
+  .octo-showcase-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
+
+@media (max-width: 640px) {
+  .octo-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+  .octo-showcase-img-wrap {
+    height: 320px;
+  }
+}
+
 
 
 .octo-mockup-topbar {

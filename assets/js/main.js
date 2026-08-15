@@ -4,57 +4,15 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Interactive Screenshot & Feature Selector
-  const screenshotCards = document.querySelectorAll('.octo-screen-selector-card');
-  const showcaseImages = document.querySelectorAll('.octo-showcase-phone-wrapper .octo-mockup-img');
-  const showcaseLiveCaption = document.getElementById('showcaseLiveCaption');
-  const heroMockupImages = document.querySelectorAll('.hero-repo-banner .octo-mockup-img');
-  const heroCaption = document.getElementById('screenshotCaption');
-
-  screenshotCards.forEach((card, index) => {
-    card.addEventListener('click', () => {
-      const caption = card.getAttribute('data-caption');
-
-      // Update card active state
-      screenshotCards.forEach(c => c.classList.remove('active'));
-      card.classList.add('active');
-
-      // Update active showcase phone image
-      showcaseImages.forEach((img, i) => {
-        if (i === index) {
-          img.classList.add('active');
-        } else {
-          img.classList.remove('active');
-        }
-      });
-
-      // Update hero mockup image if present
-      heroMockupImages.forEach((img, i) => {
-        if (i === index) {
-          img.classList.add('active');
-        } else {
-          img.classList.remove('active');
-        }
-      });
-
-      if (showcaseLiveCaption && caption) {
-        showcaseLiveCaption.textContent = caption;
-      }
-      if (heroCaption && caption) {
-        heroCaption.textContent = caption;
-      }
-    });
-  });
-
-  // 2. Gallery Lightbox Modal
+  // 1. Gallery & Showcase Lightbox Modal
   const modal = document.getElementById('octoLightboxModal');
   const modalImg = document.getElementById('octoModalImg');
   const modalClose = document.getElementById('octoModalClose');
-  const galleryThumbs = document.querySelectorAll('.octo-gallery-thumb');
+  const zoomableElements = document.querySelectorAll('.octo-showcase-img-wrap, .octo-gallery-thumb');
 
-  galleryThumbs.forEach(thumb => {
-    thumb.addEventListener('click', () => {
-      const src = thumb.getAttribute('data-src') || thumb.querySelector('img')?.src;
+  zoomableElements.forEach(elem => {
+    elem.addEventListener('click', () => {
+      const src = elem.getAttribute('data-src') || elem.querySelector('img')?.src;
       if (src && modal && modalImg) {
         modalImg.src = src;
         modal.classList.add('active');
@@ -77,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 3. FAQ Accordion
+  // 2. FAQ Accordion
   const accordionItems = document.querySelectorAll('.octo-accordion-item');
   accordionItems.forEach(item => {
     const btn = item.querySelector('.octo-accordion-btn');
@@ -90,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Copy to Clipboard
+  // 3. Copy to Clipboard
   const copyButtons = document.querySelectorAll('[data-copy]');
   copyButtons.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -107,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 5. Smooth Scrolling for Table of Contents
+  // 4. Smooth Scrolling for Table of Contents
   const tocLinks = document.querySelectorAll('.octo-legal-toc a[href^="#"]');
   tocLinks.forEach(link => {
     link.addEventListener('click', (e) => {
