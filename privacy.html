@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy • File Manager (Solana Seeker Compliant)</title>
+  <meta name="description" content="Official Privacy Policy for File Manager. Zero-knowledge, zero-telemetry, 100% local execution, and strict compliance with Solana Mobile Publisher Policy.">
+  <link rel="icon" type="image/png" href="assets/images/icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Octo Navigation Header -->
+  <header class="octo-header">
+    <div class="container-wide octo-header-inner">
+      <a href="index.html" class="octo-brand">
+        <img src="assets/images/icon.png" alt="File Manager" class="octo-brand-icon">
+        <div class="octo-repo-path">
+          <span class="org">Fossify</span>
+          <span class="divider">/</span>
+          <span class="repo">File-Manager</span>
+        </div>
+        <span class="octo-badge-public">Legal</span>
+      </a>
+
+      <nav class="octo-nav-tabs">
+        <a href="index.html" class="octo-tab">Overview</a>
+        <a href="index.html#features" class="octo-tab">Features</a>
+        <a href="index.html#screenshots" class="octo-tab">Screenshots</a>
+        <a href="terms.html" class="octo-tab">Terms (EULA)</a>
+        <a href="privacy.html" class="octo-tab active">Privacy Policy</a>
+      </nav>
+
+      <div class="octo-header-actions">
+        <a href="index.html" class="btn-octo btn-octo-outline btn-octo-sm">← Back to Overview</a>
+        <a href="https://github.com/FossifyOrg/File-Manager" target="_blank" rel="noopener noreferrer" class="btn-octo btn-octo-primary btn-octo-sm">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Legal Body Container -->
+  <div class="container-wide">
+    <div class="octo-legal-layout">
+      <!-- Sticky Table of Contents -->
+      <aside class="octo-legal-sidebar">
+        <div class="octo-legal-toc">
+          <div class="octo-legal-toc-title">Policy Sections</div>
+          <ul>
+            <li><a href="#core-principles">1. Core Privacy Principles</a></li>
+            <li><a href="#zero-telemetry">2. Zero Telemetry Architecture</a></li>
+            <li><a href="#permissions">3. Device Permissions</a></li>
+            <li><a href="#regulated-data">4. Regulated Data Handling</a></li>
+            <li><a href="#biometrics">5. Biometrics & Secret Vaults</a></li>
+            <li><a href="#third-parties">6. Third-Party Frameworks</a></li>
+            <li><a href="#solana-compliance">7. Solana Mobile Compliance</a></li>
+            <li><a href="#user-rights">8. User Rights (GDPR / CCPA)</a></li>
+            <li><a href="#data-wipe">9. Data Deletion & Reset</a></li>
+            <li><a href="#minors">10. Children's Privacy</a></li>
+            <li><a href="#contact">11. Developer Contact</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Markdown Document Body -->
+      <main class="octo-markdown-body">
+        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--color-border); padding-bottom:12px; margin-bottom:20px;">
+          <div>
+            <h1>PRIVACY_POLICY.md</h1>
+            <div style="font-size:12px; color:var(--color-neutral); margin-top:4px;">
+              <span>Document Version: 1.4.0</span> • 
+              <span>Effective Date: August 15, 2026</span> • 
+              <span class="octo-label octo-label-green">Solana Mobile Publisher Verified</span>
+            </div>
+          </div>
+          <button class="btn-octo btn-octo-outline btn-octo-sm" data-copy="https://github.com/FossifyOrg/File-Manager/blob/master/PRIVACY.md">
+            Copy Link
+          </button>
+        </div>
+
+        <div class="octo-callout-info">
+          <p><strong>Security Notice:</strong> File Manager is an offline application. It does not declare <code>android.permission.INTERNET</code>. All file indexes, thumbnails, and encrypted locker databases exist solely on your physical device hardware.</p>
+        </div>
+
+        <section id="core-principles">
+          <h2>1. Core Privacy Principles</h2>
+          <p>This Privacy Policy governs the <strong>File Manager</strong> mobile dApp ("Application"), published for the Solana Seeker ecosystem, Google Play, F-Droid, and independent Android distributions.</p>
+          <p>We operate under a strict <strong>Zero-Knowledge and Zero-Telemetry</strong> model. Your local directories, images, video recordings, cryptographic keys, documents, and system preferences are never indexed, analyzed, monetized, or transmitted to any external server or telemetry collector.</p>
+        </section>
+
+        <section id="zero-telemetry">
+          <h2>2. Zero Telemetry & Offline Processing Architecture</h2>
+          <p>Our architectural guarantees include:</p>
+          <ul>
+            <li><strong>No Sockets or HTTP Traffic:</strong> The binary contains zero networking libraries. It cannot establish TCP/UDP connections or invoke remote REST/GraphQL endpoints.</li>
+            <li><strong>No Account Identification:</strong> No sign-up, email submission, wallet binding, or identity verification is required to operate the Application.</li>
+            <li><strong>Isolated Sandboxing:</strong> App configuration parameters and bookmark paths reside strictly in Android's sandboxed internal storage directory (<code>/data/data/org.fossify.filemanager</code>).</li>
+          </ul>
+        </section>
+
+        <section id="permissions">
+          <h2>3. Device Permissions & Purpose Specification</h2>
+          <p>In accordance with Android security policies and the <a href="https://lgl.solanamobile.com/publisher-policy-web" target="_blank" rel="noopener noreferrer">Solana Mobile Publisher Policy</a>, only functional permissions are requested:</p>
+          <ul>
+            <li><code>MANAGE_EXTERNAL_STORAGE</code> / <code>READ_EXTERNAL_STORAGE</code>: Used strictly to allow file navigation, batch renaming, moving, compressing, and deleting on local flash storage, MicroSD cards, and mounted USB OTG media.</li>
+            <li><code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code>: Used exclusively to authenticate the device owner before unlocking hidden directories or launching password-protected instances.</li>
+            <li><code>POST_NOTIFICATIONS</code>: Used exclusively on Android 13+ to display background progress for compute-intensive tasks (e.g. large ZIP compression or directory copies).</li>
+          </ul>
+        </section>
+
+        <section id="regulated-data">
+          <h2>4. Regulated Data Protection</h2>
+          <p>Under the Solana Mobile Publisher Policy, "Regulated Data" encompasses government identifiers (SSNs, Passports), protected medical records (HIPAA), payment card data (PCI DSS), precise GPS geolocation, racial or ethnic origin, biometric vectors, and financial credentials.</p>
+          <p>File Manager <strong>does not collect, solicit, mine, or broker Regulated Data</strong>. If you store sensitive files or crypto recovery seed phrases locally on your device, File Manager processes those files solely on your device at your explicit command.</p>
+        </section>
+
+        <section id="biometrics">
+          <h2>5. Biometrics & Secret Vault Protection</h2>
+          <p>When you enable Biometric or PIN protection:</p>
+          <ul>
+            <li>Authentication is delegated directly to Android's secure hardware enclave (TEE / Secure Element) via the <code>BiometricPrompt</code> subsystem.</li>
+            <li>File Manager never receives, reads, or caches raw biometric vectors.</li>
+            <li>PIN and pattern hashes are stored using standard cryptographic one-way hashes in private application storage.</li>
+          </ul>
+        </section>
+
+        <section id="third-parties">
+          <h2>6. Third-Party Frameworks & Analytics SDKs</h2>
+          <p>File Manager contains <strong>zero third-party tracking, profiling, or monetization SDKs</strong> (including Firebase Analytics, Google AdMob, Adjust, AppsFlyer, or Unity Ads). The compiled APK and AAB bundles are clean, verifiable open-source builds.</p>
+        </section>
+
+        <section id="solana-compliance">
+          <h2>7. Solana Mobile dApp Store Policy Compliance</h2>
+          <p>This policy complies fully with the <a href="https://lgl.solanamobile.com/publisher-policy-web" target="_blank" rel="noopener noreferrer">Solana Mobile Publisher Policy</a> and <a href="https://lgl.solanamobile.com/developer-agreement-web" target="_blank" rel="noopener noreferrer">Developer Agreement</a>:</p>
+          <ul>
+            <li><strong>Restricted Content:</strong> Contains no illegal, dangerous, hateful, or abusive content.</li>
+            <li><strong>No Disruptive Advertising:</strong> Contains zero popup advertisements, paywalls, or forced interactions.</li>
+            <li><strong>Seed Vault Security:</strong> Operates strictly within user-granted storage boundaries and does not tamper with the Solana Mobile Seed Vault.</li>
+          </ul>
+        </section>
+
+        <section id="user-rights">
+          <h2>8. User Rights (GDPR, CCPA & International Data Laws)</h2>
+          <p>Because all data remains on your physical hardware, you maintain total sovereignty over your data under the GDPR (EU), UK GDPR, Swiss FDPA, and CCPA (California):</p>
+          <ul>
+            <li><strong>Right to Access & Portability:</strong> All data is stored in standard filesystem formats (ext4/f2fs/FAT32), directly accessible without proprietary vendor lock-in.</li>
+            <li><strong>Right to Erasure:</strong> You can delete any individual file, clear directory trees, or purge application preferences instantly.</li>
+          </ul>
+        </section>
+
+        <section id="data-wipe">
+          <h2>9. Data Deletion & Local Reset Procedures</h2>
+          <p>To erase all local configuration preferences, pinned favorites, and locker passcodes:</p>
+          <ul>
+            <li>Navigate to <code>Android Settings &rarr; Apps &rarr; File Manager &rarr; Storage &rarr; Clear Data</code>.</li>
+            <li>Uninstalling the Application immediately purges all application-private caches and settings from the device.</li>
+          </ul>
+        </section>
+
+        <section id="minors">
+          <h2>10. Children's Privacy (COPPA)</h2>
+          <p>File Manager does not collect personal data from any individuals, including children under 13 (or under the age of majority in your jurisdiction). It is entirely safe for general audience use.</p>
+        </section>
+
+        <section id="contact">
+          <h2>11. Developer Contact & Legal Inquiries</h2>
+          <p>For questions regarding this Privacy Policy or open-source compliance:</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:concerns@dappstore.solanamobile.com">concerns@dappstore.solanamobile.com</a> / <a href="mailto:privacy@fossify.org">privacy@fossify.org</a></li>
+            <li><strong>Source Repository:</strong> <a href="https://github.com/FossifyOrg/File-Manager" target="_blank" rel="noopener noreferrer">github.com/FossifyOrg/File-Manager</a></li>
+            <li><strong>Community Support:</strong> <a href="https://reddit.com/r/Fossify" target="_blank" rel="noopener noreferrer">reddit.com/r/Fossify</a></li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Octo Footer -->
+  <footer class="octo-footer">
+    <div class="container-wide octo-footer-bottom">
+      <div>&copy; 2026 Fossify & File Manager Contributors. Licensed under GNU GPL v3.0.</div>
+      <div style="display:flex; gap:16px;">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://lgl.solanamobile.com/publisher-policy-web" target="_blank">Solana Legal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
