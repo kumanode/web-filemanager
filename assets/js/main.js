@@ -4,15 +4,61 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Gallery & Showcase Lightbox Modal
+  // 1. Interactive Showcase Stage Tabs, Mockup & Panels
+  const stageTabs = document.querySelectorAll('.octo-stage-tab');
+  const stageThumbs = document.querySelectorAll('.octo-stage-thumb');
+  const stageImages = document.querySelectorAll('.octo-stage-img');
+  const stagePanels = document.querySelectorAll('.octo-stage-panel');
+
+  function switchStageSlide(index) {
+    // Update tabs
+    stageTabs.forEach((tab, i) => {
+      if (i === index) tab.classList.add('active');
+      else tab.classList.remove('active');
+    });
+
+    // Update thumbs
+    stageThumbs.forEach((thumb, i) => {
+      if (i === index) thumb.classList.add('active');
+      else thumb.classList.remove('active');
+    });
+
+    // Update phone images
+    stageImages.forEach((img, i) => {
+      if (i === index) img.classList.add('active');
+      else img.classList.remove('active');
+    });
+
+    // Update panels
+    stagePanels.forEach((panel, i) => {
+      if (i === index) panel.classList.add('active');
+      else panel.classList.remove('active');
+    });
+  }
+
+  stageTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const idx = parseInt(tab.getAttribute('data-index'), 10);
+      if (!isNaN(idx)) switchStageSlide(idx);
+    });
+  });
+
+  stageThumbs.forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      const idx = parseInt(thumb.getAttribute('data-index'), 10);
+      if (!isNaN(idx)) switchStageSlide(idx);
+    });
+  });
+
+  // 2. Gallery & Showcase Lightbox Modal
   const modal = document.getElementById('octoLightboxModal');
   const modalImg = document.getElementById('octoModalImg');
   const modalClose = document.getElementById('octoModalClose');
-  const zoomableElements = document.querySelectorAll('.octo-showcase-img-wrap, .octo-gallery-thumb');
+  const zoomableElements = document.querySelectorAll('.octo-stage-img, .octo-mockup-img');
 
   zoomableElements.forEach(elem => {
     elem.addEventListener('click', () => {
-      const src = elem.getAttribute('data-src') || elem.querySelector('img')?.src;
+      const src = elem.getAttribute('data-src') || elem.src;
       if (src && modal && modalImg) {
         modalImg.src = src;
         modal.classList.add('active');
@@ -35,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. FAQ Accordion
+  // 3. FAQ Accordion
   const accordionItems = document.querySelectorAll('.octo-accordion-item');
   accordionItems.forEach(item => {
     const btn = item.querySelector('.octo-accordion-btn');
@@ -44,23 +90,6 @@ document.addEventListener('DOMContentLoaded', () => {
       accordionItems.forEach(i => i.classList.remove('active'));
       if (!isActive) {
         item.classList.add('active');
-      }
-    });
-  });
-
-  // 3. Copy to Clipboard
-  const copyButtons = document.querySelectorAll('[data-copy]');
-  copyButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const textToCopy = btn.getAttribute('data-copy');
-      if (textToCopy) {
-        navigator.clipboard.writeText(textToCopy).then(() => {
-          const originalText = btn.innerHTML;
-          btn.innerHTML = '<span>✓ Copied</span>';
-          setTimeout(() => {
-            btn.innerHTML = originalText;
-          }, 2000);
-        });
       }
     });
   });

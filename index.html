@@ -21,7 +21,7 @@
       <nav class="octo-nav-tabs">
         <a href="#overview" class="octo-tab active">Overview</a>
         <a href="#screens" class="octo-tab">App Screens</a>
-        <a href="#features" class="octo-tab">Features</a>
+        <a href="#features" class="octo-tab">Key Benefits</a>
         <a href="#faq" class="octo-tab">FAQ</a>
         <a href="privacy.html" class="octo-tab">Privacy</a>
         <a href="terms.html" class="octo-tab">Terms</a>
@@ -53,11 +53,11 @@
           </p>
 
           <div class="hero-badges-wrap">
-            <a href="#features" class="octo-topic-chip">easy-to-use</a>
-            <a href="#features" class="octo-topic-chip">fingerprint-lock</a>
-            <a href="#features" class="octo-topic-chip">zip-manager</a>
-            <a href="#features" class="octo-topic-chip">dark-mode</a>
-            <a href="#features" class="octo-topic-chip">text-editor</a>
+            <a href="#screens" class="octo-topic-chip">easy-to-use</a>
+            <a href="#screens" class="octo-topic-chip">fingerprint-lock</a>
+            <a href="#screens" class="octo-topic-chip">zip-manager</a>
+            <a href="#screens" class="octo-topic-chip">amoled-dark</a>
+            <a href="#screens" class="octo-topic-chip">built-in-editor</a>
             <a href="https://solanamobile.com" target="_blank" class="octo-topic-chip">solana-seeker</a>
           </div>
 
@@ -85,143 +85,228 @@
     </div>
   </section>
 
-  <!-- Clean App Screens & Features Grid Section -->
+  <!-- Interactive App Screens Showcase Section -->
   <section class="section-spacing" id="screens">
     <div class="container-wide">
       <div class="octo-card-header">
         <div>
           <h2>App Screens & Core Features</h2>
-          <p>Explore the clean, intuitive interface designed for everyday convenience and privacy.</p>
+          <p>Click on any tab or thumbnail below to explore each feature in detail.</p>
         </div>
-        <span class="octo-label octo-label-green">6 Features</span>
+        <span class="octo-label octo-label-green">Interactive Preview</span>
       </div>
 
-      <!-- 6 Clean Showcase Cards -->
-      <div class="octo-showcase-grid">
-        <!-- 01. Explorer -->
-        <div class="octo-showcase-card">
-          <div class="octo-showcase-img-wrap" data-src="assets/images/1.jpg">
-            <img src="assets/images/1.jpg" alt="Files and Folders Explorer" loading="lazy">
-            <div class="octo-showcase-zoom-hint">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
-              Click to Zoom
+      <div class="octo-stage-container">
+        <!-- Tab Navigation Pills -->
+        <div class="octo-stage-tabs">
+          <button class="octo-stage-tab active" data-index="0">📁 01. Files & Folders</button>
+          <button class="octo-stage-tab" data-index="1">⚡ 02. File Actions</button>
+          <button class="octo-stage-tab" data-index="2">ℹ️ 03. File Details</button>
+          <button class="octo-stage-tab" data-index="3">🎨 04. Themes & Dark Mode</button>
+          <button class="octo-stage-tab" data-index="4">🔒 05. Fingerprint Lock</button>
+          <button class="octo-stage-tab" data-index="5">📦 06. ZIP & Tools</button>
+        </div>
+
+        <!-- Showcase Stage Box -->
+        <div class="octo-stage-box">
+          <!-- Left: Phone Mockup Frame -->
+          <div class="octo-stage-phone-col">
+            <div class="octo-stage-phone-mockup">
+              <img src="assets/images/1.jpg" class="octo-stage-img active" alt="Files and Folders" data-src="assets/images/1.jpg">
+              <img src="assets/images/2.jpg" class="octo-stage-img" alt="File Actions" data-src="assets/images/2.jpg">
+              <img src="assets/images/3.jpg" class="octo-stage-img" alt="File Details" data-src="assets/images/3.jpg">
+              <img src="assets/images/4.jpg" class="octo-stage-img" alt="Themes and Dark Mode" data-src="assets/images/4.jpg">
+              <img src="assets/images/5.jpg" class="octo-stage-img" alt="Fingerprint Lock" data-src="assets/images/5.jpg">
+              <img src="assets/images/6.jpg" class="octo-stage-img" alt="ZIP Compression" data-src="assets/images/6.jpg">
             </div>
           </div>
-          <div class="octo-showcase-body">
-            <div class="octo-showcase-tag">
-              <span class="octo-label octo-label-blue">01 • Navigation</span>
-              <span class="octo-label octo-label-green">Offline</span>
+
+          <!-- Right: Detailed Feature Breakdown Panels -->
+          <div class="octo-stage-info-col">
+            <!-- Panel 01 -->
+            <div class="octo-stage-panel active">
+              <div class="octo-stage-badge-row">
+                <span class="octo-label octo-label-blue">01 • Navigation</span>
+                <span class="octo-label octo-label-green">Offline Fast</span>
+              </div>
+              <h3>Files & Folders Explorer</h3>
+              <p>Navigate your device storage, SD card, and USB OTG drives effortlessly. Enjoy fast folder browsing with instant search and favorite bookmarks.</p>
+              <ul class="octo-stage-bullets">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Quick Navigation:</strong> Set any custom folder as your launch home.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Instant Search:</strong> Find files across internal and external media in milliseconds.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Favorites & Shortcuts:</strong> Pin frequently used directories for one-tap access.</span>
+                </li>
+              </ul>
             </div>
-            <h3>Files & Folders Explorer</h3>
-            <p>Fast directory navigation, favorite folder shortcuts, instant file search, and quick access to recent downloads.</p>
+
+            <!-- Panel 02 -->
+            <div class="octo-stage-panel">
+              <div class="octo-stage-badge-row">
+                <span class="octo-label octo-label-blue">02 • File Management</span>
+                <span class="octo-label octo-label-purple">Batch Operations</span>
+              </div>
+              <h3>Simple File Actions & Batch Tools</h3>
+              <p>Manage multiple files smoothly with multi-select. Copy, move, rename, share, or delete items in seconds without complex menus.</p>
+              <ul class="octo-stage-bullets">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Batch Multi-Selection:</strong> Select, move, and copy multiple files together.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Flexible Sorting:</strong> Sort by name, size, date modified, or file extension.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Direct Sharing:</strong> Send files to any app with standard Android sharing.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Panel 03 -->
+            <div class="octo-stage-panel">
+              <div class="octo-stage-badge-row">
+                <span class="octo-label octo-label-blue">03 • Properties</span>
+                <span class="octo-label octo-label-green">Details</span>
+              </div>
+              <h3>File Details & Properties</h3>
+              <p>Get complete insight into any file or folder on your device. Inspect exact paths, file size in bytes, modification timestamps, and permissions.</p>
+              <ul class="octo-stage-bullets">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Accurate Metadata:</strong> See exact file sizes and folder item counts.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Path Inspector:</strong> Copy the exact physical filesystem path in one click.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Permissions Overview:</strong> Check read/write access permissions.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Panel 04 -->
+            <div class="octo-stage-panel">
+              <div class="octo-stage-badge-row">
+                <span class="octo-label octo-label-blue">04 • Appearance</span>
+                <span class="octo-label octo-label-purple">AMOLED Dark</span>
+              </div>
+              <h3>Themes & AMOLED Dark Mode</h3>
+              <p>Personalize the appearance to match your style. Enjoy a pure black AMOLED dark mode that looks stunning and conserves battery life.</p>
+              <ul class="octo-stage-bullets">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>True Black AMOLED:</strong> 100% black pixels for maximum battery savings.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Custom Accent Colors:</strong> Choose your favorite theme accent and folder icons.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>System Auto Theme:</strong> Automatically switches between light and dark modes.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Panel 05 -->
+            <div class="octo-stage-panel">
+              <div class="octo-stage-badge-row">
+                <span class="octo-label octo-label-blue">05 • Security</span>
+                <span class="octo-label octo-label-green">Biometric</span>
+              </div>
+              <h3>Fingerprint & PIN Security Lock</h3>
+              <p>Keep sensitive files, crypto seed phrases, and confidential folders safe. Lock specific directories or the entire app with your fingerprint sensor or a private PIN.</p>
+              <ul class="octo-stage-bullets">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Biometric Authentication:</strong> Unlock instantly with device fingerprint sensor.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>PIN & Pattern Lock:</strong> Backup protection with custom passcodes.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Hidden Vault:</strong> Conceal sensitive folders from standard directory listings.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Panel 06 -->
+            <div class="octo-stage-panel">
+              <div class="octo-stage-badge-row">
+                <span class="octo-label octo-label-blue">06 • Utilities</span>
+                <span class="octo-label octo-label-orange">Built-in Editor</span>
+              </div>
+              <h3>ZIP Compression & Tools</h3>
+              <p>Create and unpack ZIP, TAR, and GZ archives with zero external dependencies. Read and edit text files directly with the built-in document editor.</p>
+              <ul class="octo-stage-bullets">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Archive Support:</strong> Compress and decompress ZIP, TAR, and GZ archives.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>Built-in Text Editor:</strong> View, edit, and save plain text files on the fly.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+                  <span><strong>MicroSD & USB OTG:</strong> Full read/write access to external storage media.</span>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
 
-        <!-- 02. Actions -->
-        <div class="octo-showcase-card">
-          <div class="octo-showcase-img-wrap" data-src="assets/images/2.jpg">
-            <img src="assets/images/2.jpg" alt="Simple File Actions" loading="lazy">
-            <div class="octo-showcase-zoom-hint">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
-              Click to Zoom
-            </div>
+        <!-- 6 Thumbnails Strip -->
+        <div class="octo-stage-thumbs">
+          <div class="octo-stage-thumb active" data-index="0">
+            <img src="assets/images/1.jpg" alt="01. Explorer">
+            <span>01. Explorer</span>
           </div>
-          <div class="octo-showcase-body">
-            <div class="octo-showcase-tag">
-              <span class="octo-label octo-label-blue">02 • File Management</span>
-              <span class="octo-label octo-label-purple">Batch Tools</span>
-            </div>
-            <h3>Simple File Actions</h3>
-            <p>Copy, move, rename, share, or delete single or multiple files with an intuitive multi-selection interface.</p>
+          <div class="octo-stage-thumb" data-index="1">
+            <img src="assets/images/2.jpg" alt="02. Actions">
+            <span>02. Actions</span>
           </div>
-        </div>
-
-        <!-- 03. Info -->
-        <div class="octo-showcase-card">
-          <div class="octo-showcase-img-wrap" data-src="assets/images/3.jpg">
-            <img src="assets/images/3.jpg" alt="File Details and Properties" loading="lazy">
-            <div class="octo-showcase-zoom-hint">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
-              Click to Zoom
-            </div>
+          <div class="octo-stage-thumb" data-index="2">
+            <img src="assets/images/3.jpg" alt="03. Details">
+            <span>03. Details</span>
           </div>
-          <div class="octo-showcase-body">
-            <div class="octo-showcase-tag">
-              <span class="octo-label octo-label-blue">03 • Properties</span>
-              <span class="octo-label octo-label-green">Details</span>
-            </div>
-            <h3>File Details & Properties</h3>
-            <p>View complete metadata, exact storage file paths, file sizes, last modified dates, and permission details.</p>
+          <div class="octo-stage-thumb" data-index="3">
+            <img src="assets/images/4.jpg" alt="04. Themes">
+            <span>04. Themes</span>
           </div>
-        </div>
-
-        <!-- 04. Themes -->
-        <div class="octo-showcase-card">
-          <div class="octo-showcase-img-wrap" data-src="assets/images/4.jpg">
-            <img src="assets/images/4.jpg" alt="Themes and AMOLED Dark Mode" loading="lazy">
-            <div class="octo-showcase-zoom-hint">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
-              Click to Zoom
-            </div>
+          <div class="octo-stage-thumb" data-index="4">
+            <img src="assets/images/5.jpg" alt="05. Security">
+            <span>05. Security</span>
           </div>
-          <div class="octo-showcase-body">
-            <div class="octo-showcase-tag">
-              <span class="octo-label octo-label-blue">04 • Appearance</span>
-              <span class="octo-label octo-label-purple">AMOLED Dark</span>
-            </div>
-            <h3>Themes & Dark Mode</h3>
-            <p>Custom accent colors, icon styles, and pure black AMOLED dark mode to save battery life on OLED screens.</p>
-          </div>
-        </div>
-
-        <!-- 05. Security -->
-        <div class="octo-showcase-card">
-          <div class="octo-showcase-img-wrap" data-src="assets/images/5.jpg">
-            <img src="assets/images/5.jpg" alt="Fingerprint and PIN Security Lock" loading="lazy">
-            <div class="octo-showcase-zoom-hint">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
-              Click to Zoom
-            </div>
-          </div>
-          <div class="octo-showcase-body">
-            <div class="octo-showcase-tag">
-              <span class="octo-label octo-label-blue">05 • Security</span>
-              <span class="octo-label octo-label-green">Biometric</span>
-            </div>
-            <h3>Fingerprint & PIN Lock</h3>
-            <p>Protect private folders or require biometric authentication before opening hidden folders and sensitive files.</p>
-          </div>
-        </div>
-
-        <!-- 06. Tools -->
-        <div class="octo-showcase-card">
-          <div class="octo-showcase-img-wrap" data-src="assets/images/6.jpg">
-            <img src="assets/images/6.jpg" alt="ZIP Compression and File Tools" loading="lazy">
-            <div class="octo-showcase-zoom-hint">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
-              Click to Zoom
-            </div>
-          </div>
-          <div class="octo-showcase-body">
-            <div class="octo-showcase-tag">
-              <span class="octo-label octo-label-blue">06 • Utilities</span>
-              <span class="octo-label octo-label-orange">Built-in Editor</span>
-            </div>
-            <h3>ZIP Compression & Tools</h3>
-            <p>Create and extract ZIP archives on your phone, plus view and edit text files directly with the built-in editor.</p>
+          <div class="octo-stage-thumb" data-index="5">
+            <img src="assets/images/6.jpg" alt="06. Tools">
+            <span>06. Tools</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Core Highlights Grid -->
+  <!-- 3 Key Pillars Section -->
   <section class="section-spacing" id="features" style="background-color: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
     <div class="container-wide">
       <div class="octo-card-header">
         <div>
-          <h2>Why Choose File Manager</h2>
-          <p>Lightweight, straightforward, and 100% private by design.</p>
+          <h2>Key Benefits & Architecture</h2>
+          <p>Built from the ground up to respect your privacy and device resources.</p>
         </div>
       </div>
 
@@ -238,40 +323,16 @@
           <div class="octo-feature-icon">
             <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M4 4a4 4 0 0 1 8 0v2h.25c.966 0 1.75.784 1.75 1.75v6.5A1.75 1.75 0 0 1 12.25 16h-8.5A1.75 1.75 0 0 1 2 14.25v-6.5C2 6.784 2.784 6 3.75 6H4Zm1.5 2h5V4a2.5 2.5 0 0 0-5 0Z"/></svg>
           </div>
-          <h4>Fingerprint & PIN Lock</h4>
-          <p>Keep sensitive folders locked and hidden from other people with your phone's biometric hardware.</p>
+          <h4>Fingerprint & PIN Security</h4>
+          <p>Keep sensitive folders locked and hidden with your phone's biometric hardware authentication.</p>
         </div>
 
         <div class="octo-feature-card">
           <div class="octo-feature-icon">
             <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 0-1.06 1.06l3.04 3.04a.75.75 0 1 0 1.06-1.06l-3.04-3.04Z"/></svg>
           </div>
-          <h4>Instant Search & Shortcuts</h4>
-          <p>Quickly find any document or photo in milliseconds, and bookmark your most used folders to your home screen.</p>
-        </div>
-
-        <div class="octo-feature-card">
-          <div class="octo-feature-icon">
-            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"/></svg>
-          </div>
-          <h4>ZIP Archive Tools</h4>
-          <p>Compress files to save space, or extract ZIP, TAR, and GZ archives without needing separate apps.</p>
-        </div>
-
-        <div class="octo-feature-card">
-          <div class="octo-feature-icon">
-            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25a1.75 1.75 0 0 1 .445-.758l8.61-8.61Zm1.414 1.06a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"/></svg>
-          </div>
-          <h4>Built-in Text Editor</h4>
-          <p>Read and edit text files, notes, and documents directly in the app with convenient zoom controls.</p>
-        </div>
-
-        <div class="octo-feature-card">
-          <div class="octo-feature-icon">
-            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Z"/></svg>
-          </div>
-          <h4>SD Card & USB Support</h4>
-          <p>Manage external MicroSD cards and USB flash drives seamlessly with Android's storage framework.</p>
+          <h4>Lightweight & Ad-Free</h4>
+          <p>Starts instantly, consumes minimal memory, and contains zero advertisements or paid paywalls.</p>
         </div>
       </div>
     </div>
@@ -356,7 +417,7 @@
           <ul>
             <li><a href="#overview">Overview</a></li>
             <li><a href="#screens">App Screens</a></li>
-            <li><a href="#features">Features</a></li>
+            <li><a href="#features">Key Benefits</a></li>
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </div>
@@ -372,10 +433,10 @@
         </div>
 
         <div class="octo-footer-col">
-          <h5>Links</h5>
+          <h5>Ecosystem</h5>
           <ul>
-            <li><a href="https://github.com/kumanode/web-filemanager" target="_blank">GitHub Repository</a></li>
             <li><a href="https://solanamobile.com" target="_blank">Solana Seeker</a></li>
+            <li><a href="https://solanamobile.com/dapp-store" target="_blank">Solana dApp Store</a></li>
           </ul>
         </div>
       </div>
@@ -385,7 +446,7 @@
         <div style="display:flex; gap:16px;">
           <a href="terms.html">Terms</a>
           <a href="privacy.html">Privacy</a>
-          <a href="https://github.com/kumanode/web-filemanager" target="_blank">GitHub</a>
+          <a href="https://solanamobile.com" target="_blank">Solana dApp Store</a>
         </div>
       </div>
     </div>
